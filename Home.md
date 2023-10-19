@@ -2,7 +2,7 @@ Welcome to the 0opDRO wiki!
 
 # Documentation
 
-### [The "blackpill" firmware programming manual](https://github.com/0-operator/0opDRO/wiki/programing).
+### [The "blackpill" firmware programming manual](https://github.com/0-operator/0opDRO/wiki/Programing).
 ### [The schematic manual](https://github.com/0-operator/0opDRO/blob/main/schematic).
 
 ## Adapter Description
