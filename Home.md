@@ -23,4 +23,5 @@ The board has red LED "Error", it works with STM32 only:
 - "Error" LED shortly switched on or off ones - low power from battery (not used in default release).
 - "Error" LED shortly switched on or off three times - tachometer error, an error resets automatically. 
 
-[![Soft Touch](https://img.youtube.com/vi/QlA7lpwJEsw/0.jpg)](https://www.youtube.com/watch?v=QlA7lpwJEsw "Soft Touch")
+[![Soft Touch](https://img.youtube.com/vi/QlA7lpwJEsw/3.jpg)](https://www.youtube.com/watch?v=QlA7lpwJEsw "Soft Touch")
+
